@@ -1,0 +1,8 @@
+[{
+      "relation": ["delegate_permission/common.handle_all_urls"],
+      "target": {
+        "namespace": "android_app",
+        "package_name": "io.github.ayaz_cmyk.twa",
+        "sha256_cert_fingerprints": ["95:47:78:39:6D:70:3D:FB:F4:A4:1B:88:6D:30:B7:97:68:A6:95:B8:03:16:F8:A3:83:00:77:7C:1D:6D:12:A0"]
+      }
+    }]
